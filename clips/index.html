@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hussam Clips</title>
+  <meta name="description" content="Podcasts, streams and interviews cut into vertical clips for Instagram Reels and clipping campaigns.">
+  <meta property="og:title" content="Hussam Clips">
+  <meta property="og:description" content="Long videos in. Short clips out. Clips for Instagram Reels and clipping campaigns.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#EDEFF2">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="top-row">
+      <a class="brand" href="#top" id="brand">Hussam Clips</a>
+      <a class="btn btn-small" href="#contact">Send a campaign</a>
+    </div>
+    <nav class="timeline" aria-label="Sections">
+      <ol class="segments" id="segments">
+        <li><a href="#top" data-section="top">Intro</a></li>
+        <li><a href="#clips" data-section="clips">Clips</a></li>
+        <li><a href="#niches" data-section="niches">What I clip</a></li>
+        <li><a href="#how" data-section="how">Steps</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ol>
+      <span class="playhead" id="playhead" aria-hidden="true"></span>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="caption">
+      <h1 class="caption" id="caption">
+        <span class="line">Long videos in.</span>
+        <span class="line">Short clips out.</span>
+      </h1>
+      <p class="intro" id="intro"></p>
+      <div class="actions">
+        <a class="btn" href="#contact">Send a campaign</a>
+        <a class="btn btn-quiet" href="#clips">Watch the clips</a>
+      </div>
+      <p class="proof" id="proof" hidden></p>
+    </section>
+
+    <section class="block" id="clips" aria-labelledby="clips-title">
+      <h2 class="title" id="clips-title">Recent clips</h2>
+      <ul class="reels" id="reels"></ul>
+    </section>
+
+    <section class="block" id="niches" aria-labelledby="niches-title">
+      <h2 class="title" id="niches-title">What I clip</h2>
+      <ul class="niches" id="niche-list"></ul>
+    </section>
+
+    <section class="block" id="how" aria-labelledby="how-title">
+      <h2 class="title" id="how-title">How a campaign runs</h2>
+      <ol class="steps" id="steps"></ol>
+      <p class="rules" id="rules"></p>
+    </section>
+
+    <section class="block contact" id="contact" aria-labelledby="contact-title">
+      <h2 class="title" id="contact-title">Got a campaign?</h2>
+      <p class="contact-intro" id="contact-line">Send the link and the rules, and I'll get back to you.</p>
+      <ul class="links" id="links"></ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span id="year">2026</span> <span id="foot-name">Hussam Clips</span></p>
+    <a id="foot-ig" href="#" target="_blank" rel="noopener">Instagram</a>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
