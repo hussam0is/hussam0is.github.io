@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#12151a" />
+    <title>Cement Gate Viewer</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="./assets/index-Wt3GFKVK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DL-UP1cF.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="view"></canvas>
+
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn" type="button" aria-label="Open controls">☰</button>
+        <div class="title-block">
+          <strong>Cement Gate</strong>
+          <span>v3.2 (Gemini Neon Verified)</span>
+        </div>
+        <button id="xrayBtn" class="chip" type="button">X-ray</button>
+      </header>
+
+      <div id="compass" class="compass" aria-hidden="true">
+        <span class="cx">+X</span>
+        <span class="cy">+Y</span>
+        <span class="cz">+Z</span>
+      </div>
+
+      <div id="viewChips" class="view-chips">
+        <button type="button" data-view="iso">Iso</button>
+        <button type="button" data-view="front">Front</button>
+        <button type="button" data-view="back">Back</button>
+        <button type="button" data-view="left">Left</button>
+        <button type="button" data-view="right">Right</button>
+        <button type="button" data-view="top">Top</button>
+        <button type="button" data-view="bottom">Bottom</button>
+        <button type="button" data-view="reset">Reset</button>
+      </div>
+
+      <aside id="drawer" class="drawer" hidden>
+        <div class="drawer-head">
+          <strong>Inspect</strong>
+          <button id="closeDrawer" class="icon-btn" type="button" aria-label="Close controls">✕</button>
+        </div>
+
+        <label class="slider-row">
+          <span>Gate swing <b id="swingVal">0°</b></span>
+          <input id="swing" type="range" min="0" max="90" step="1" value="0" />
+          <small>0° closed → 90° open. Pinion turns 3× (20T → 60T).</small>
+        </label>
+
+        <label class="slider-row">
+          <span>Exploded view <b id="explodeVal">0%</b></span>
+          <input id="explode" type="range" min="0" max="100" step="1" value="0" />
+        </label>
+
+        <section class="spec">
+          <h2>v3.2 (Gemini Neon Verified)</h2>
+          <ul>
+            <li>7 strictly manifold waterproof parts</li>
+            <li>414.8 × 414.0 mm rotated @ 31.5° bed fit</li>
+            <li>0.000 mm³ static and 0–90° dynamic boolean intersections</li>
+            <li>22 v3.1 defects fixed: reversed roof slope, plugged e-stop, continuous 45° beveled drip skirt, restored bay floor/standoffs/divider with Ø2.0 mm septum groove, restored 5.5 mm gear-chamber pan + downward labyrinth collar, 13 bolts analytically outside O-ring groove, unblocked M12 ports + blind servo/idler pocket, continuous Ø22.1 mm lower bearing stack bore, flush 15° camera bezel with dual O-ring grooves and grounded cable duct</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Parts</h2>
+          <div id="partToggles" class="toggles"></div>
+        </section>
+
+        <section id="inspectCard" class="inspect">
+          <h2>Tap a part</h2>
+          <p>Tap any solid to highlight it and read its name, size, and notes. Drag to orbit, pinch to zoom, two-finger drag to pan.</p>
+        </section>
+
+        <section>
+          <h2>Call-out notes</h2>
+          <textarea id="notes" rows="3" placeholder="What should change? e.g. Left/+X pod wall, collar knob clearance…"></textarea>
+          <button id="copyNotes" class="wide-btn" type="button">Copy call-out</button>
+        </section>
+
+        <p class="axis-help">
+          Sides: Front −Y · Back +Y · Left +X · Right −X · Top +Z · Bottom −Z.
+          Opening centre is the origin. Pivot is at X = 148 mm.
+        </p>
+      </aside>
+
+      <div id="status" class="status">Loading OpenSCAD meshes…</div>
+    </div>
+  </body>
+</html>

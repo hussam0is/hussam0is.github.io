@@ -1,0 +1,139 @@
+{
+  "units": "mm",
+  "source": "cad/*.scad v3.2 Gemini Neon Verified",
+  "parts": {
+    "chassis_base": {
+      "faces_raw": 20858,
+      "faces": 20858,
+      "vertices": 10395,
+      "bounds": [
+        [
+          -150.0,
+          -150.0,
+          0.0
+        ],
+        [
+          297.0,
+          150.0,
+          86.9176
+        ]
+      ],
+      "bytes": 375800,
+      "stl_bytes": 3470007
+    },
+    "wear_ring_mono": {
+      "faces_raw": 5096,
+      "faces": 5096,
+      "vertices": 2536,
+      "bounds": [
+        [
+          -111.0,
+          -111.0,
+          0.0
+        ],
+        [
+          111.0,
+          111.0,
+          8.0
+        ]
+      ],
+      "bytes": 92332,
+      "stl_bytes": 891316
+    },
+    "gate_rotor": {
+      "faces_raw": 3638,
+      "faces": 3638,
+      "vertices": 1809,
+      "bounds": [
+        [
+          -108.0,
+          -108.0,
+          19.0
+        ],
+        [
+          177.0,
+          108.0,
+          53.0
+        ]
+      ],
+      "bytes": 66112,
+      "stl_bytes": 616889
+    },
+    "main_gear_60t": {
+      "faces_raw": 19060,
+      "faces": 19060,
+      "vertices": 9518,
+      "bounds": [
+        [
+          -61.9999,
+          -15.0,
+          0.0
+        ],
+        [
+          15.0,
+          61.9999,
+          35.0
+        ]
+      ],
+      "bytes": 343712,
+      "stl_bytes": 3579137
+    },
+    "pinion_20t": {
+      "faces_raw": 21336,
+      "faces": 21336,
+      "vertices": 10660,
+      "bounds": [
+        [
+          -21.9992,
+          -21.9992,
+          0.0
+        ],
+        [
+          21.9992,
+          21.9992,
+          16.0
+        ]
+      ],
+      "bytes": 384752,
+      "stl_bytes": 3994549
+    },
+    "service_cover": {
+      "faces_raw": 35880,
+      "faces": 35880,
+      "vertices": 17914,
+      "bounds": [
+        [
+          110.214,
+          -88.8,
+          54.0
+        ],
+        [
+          297.0,
+          149.0,
+          99.4217
+        ]
+      ],
+      "bytes": 646320,
+      "stl_bytes": 6103098
+    },
+    "cam_bezel": {
+      "faces_raw": 1632,
+      "faces": 1632,
+      "vertices": 808,
+      "bounds": [
+        [
+          50.3918,
+          66.679,
+          77.0824
+        ],
+        [
+          112.625,
+          126.828,
+          96.5768
+        ]
+      ],
+      "bytes": 30084,
+      "stl_bytes": 312223
+    }
+  }
+}
